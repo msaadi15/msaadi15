@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Msaadi Abd-Ellah 👋</h1>
+<h1 align="center">Hi there, I'm Msaadi Abd-Ellah 
 
 <h3 align="center">Meteorology Engineer | AI & Scientific Computing for Atmospheric Science</h3>
 
@@ -12,18 +12,18 @@
 
 ---
 
-### 🌩️ About Me
+###  About Me
 
-- 🎓 Meteorology Engineer, graduated from the **Hassania School of Public Works (EHTP)**, Casablanca (2023–2026)
-- 🔬 **Research Intern at LAERO, Toulouse**, working on 3D visualization of high-resolution storm simulations (Meso-NH, Cyclone IDAI, EXAEDRE campaign)
-- 🛰️ Past research on **deep learning for convective system detection** from satellite imagery (U-Net, MSG data), **coastal upwelling variability** (ERA5, xarray), and **fog remote sensing** (Random Forest, XGBoost)
-- 💻 Passionate about the intersection of **numerical weather prediction, high-performance computing, and machine learning**
-- 🌍 Based between Morocco and France
-- 🚀 Open to opportunities in numerical weather prediction, AI for weather/climate, and scientific computing
+-  Meteorology Engineer, graduated from the **Hassania School of Public Works (EHTP)**, Casablanca (2023–2026)
+-  **Research Intern at LAERO, Toulouse**, working on 3D visualization of high-resolution storm simulations (Meso-NH, Cyclone IDAI, EXAEDRE campaign)
+-  Past research on **deep learning for convective system detection** from satellite imagery (U-Net, MSG data), **coastal upwelling variability** (ERA5, xarray), and **fog remote sensing** (Random Forest, XGBoost)
+-  Passionate about the intersection of **numerical weather prediction, high-performance computing, and machine learning**
+-  Based between Morocco and France
+-  Open to opportunities in numerical weather prediction, AI for weather/climate, and scientific computing
 
 ---
 
-### 🛰️ What I Work With
+###  What I Work With
 
 **Atmospheric Modeling**
 <p>
@@ -61,7 +61,7 @@
 
 ---
 
-### 🔭 Research Highlights
+### Research Highlights
 
 | Project | Focus | Tools |
 |---|---|---|
@@ -72,7 +72,7 @@
 
 ---
 
-### 📊 GitHub Stats
+### GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=msaadi15&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
