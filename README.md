@@ -89,5 +89,5 @@
 ---
 
 <p align="center">
-  <em>Building tools to see, understand, and predict the atmosphere — one simulation at a time. 🌪️</em>
+  <em>Building tools to see, understand, and predict the atmosphere.
 </p>
