@@ -57,7 +57,7 @@
   <img src="https://img.shields.io/badge/PyVista-blue?style=flat" />
   <img src="https://img.shields.io/badge/SLURM-red?style=flat" />
   <img src="https://img.shields.io/badge/NetCDF-teal?style=flat" />
-</p>
+</p>show_icons
 
 ---
 
@@ -69,8 +69,8 @@
 | **Convective System Segmentation** (DGM Morocco) | U-Net semantic segmentation on MSG satellite imagery | TensorFlow/Keras, OpenCV |
 | **Coastal Upwelling & Climate Change** | 42-year ERA5 analysis of upwelling–NAO teleconnection | xarray, statsmodels, Granger causality |
 | **Fog & Low Stratus Mapping** | Fog climatology for water-harvesting site identification | Random Forest, XGBoost, MSG/EUMETSAT |
+|---|---|---|
 
----
 
 ### GitHub Stats
 
@@ -81,7 +81,7 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=msaadi15&layout=compact&theme=default&hide_border=true&cache_seconds=1800" alt="Top Languages" />
 </p>
----
+
 
 <p align="center">
   <em>Building tools to see, understand, and predict the atmosphere.
