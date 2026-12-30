@@ -69,7 +69,6 @@
 | **Convective System Segmentation** (DGM Morocco) | U-Net semantic segmentation on MSG satellite imagery | TensorFlow/Keras, OpenCV |
 | **Coastal Upwelling & Climate Change** | 42-year ERA5 analysis of upwelling–NAO teleconnection | xarray, statsmodels, Granger causality |
 | **Fog & Low Stratus Mapping** | Fog climatology for water-harvesting site identification | Random Forest, XGBoost, MSG/EUMETSAT |
-|---|---|---|
 
 
 ### GitHub Stats
