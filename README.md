@@ -74,18 +74,13 @@
 
 ### GitHub Stats
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=msaadi15&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-</p>
+<p align="center">   <img src="https://github-readme-stats.vercel.app/api?username=msaadi15&show_icons=true&theme=default&hide_border=true&cache_seconds=1800" alt="GitHub Stats" /> </p>
+
+<p align="center">   <img src="https://streak-stats.demolab.com/?user=msaadi15&theme=default&hide_border=true" alt="GitHub Streak" /> </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=msaadi15&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=msaadi15&layout=compact&theme=default&hide_border=true&cache_seconds=1800" alt="Top Languages" />
 </p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=msaadi15&layout=compact&hide_border=true" alt="Top Languages" />
-</p>
-
 ---
 
 <p align="center">
